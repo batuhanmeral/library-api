@@ -26,6 +26,8 @@
 		<jacoco.version>0.8.16</jacoco.version>
 		<error-prone.version>2.52.0</error-prone.version>
 		<springdoc.version>3.2.0</springdoc.version>
+		<!-- Overrides Spring Boot 4.2.0 (11.0.27) for CVE-2026-118028; remove once Boot manages 11.0.29 or later. -->
+		<tomcat.version>11.0.29</tomcat.version>
 	</properties>
 
 	<dependencies>
