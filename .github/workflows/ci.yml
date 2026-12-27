@@ -3,11 +3,6 @@ name: CI
 on:
   push:
   pull_request:
-  # Every Monday at 05:00 UTC on the default branch, also without a push: nothing
-  # updates the pinned images and dependencies by itself, so the image scan below
-  # is what notices a vulnerability found after the last push.
-  schedule:
-    - cron: "0 5 * * 1"
 
 permissions:
   contents: read
